@@ -1,11 +1,14 @@
 ## Hi, I'm Youssra Haddouch 👋
 
-Engineering student at **ENSAM Meknès** (Morocco). I build full-stack applications and I'm especially interested in applying AI to education.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Youssra%20Haddouch-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssra-haddouch-830565297)
+[![Email](https://img.shields.io/badge/Email-youssrahaddouch0103%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:youssrahaddouch0103@gmail.com)
+
+Computer Engineering student at **ENSAM Meknès** (Morocco), specializing in **Software Engineering & Intelligent Systems** (class of 2028). I build full-stack applications and I'm especially interested in applying AI to education.
 
 - 🔭 Currently working on **[QuizFlow](https://github.com/youssrahaddouch0103-coder/QuizFlow)**, a real-time quiz and polling platform for the classroom, with AI-generated questions from course material (RAG)
 - 🌱 Deepening my skills in Spring Boot, React/TypeScript, LLMs and vector search
 - 🤝 Open to internships and collaborations
-- 📫 Reach me at youssrahaddouch0103@gmail.com
+- 📫 Reach me at youssrahaddouch0103@gmail.com or on [LinkedIn](https://www.linkedin.com/in/youssra-haddouch-830565297)
 
 ### 🛠️ Tech stack
 
